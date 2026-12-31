@@ -3,7 +3,7 @@
 - **Mã đề:** 11
 - **Họ tên:** Trần Mạnh Hoa
 - **Lớp:** CNTT1
-- **Link repository:**
+- **Link repository:** https://github.com/accountstool/HN-KS26-CNTT1_GDWeb_H01/
 - **Hệ điều hành (Windows/macOS):** macOS
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chrome
 
